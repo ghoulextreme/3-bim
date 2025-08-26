@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function(){
      
      const alternaContraste = document.getElementById('alterna-contraste')
  
-     let tamanhoAtualFonte = 1;
+     let tamanhoAtualFonte = o.7;
  
      aumentaFonteBotao.addEventListener('click', function(){
          tamanhoAtualFonte += 0.1;
